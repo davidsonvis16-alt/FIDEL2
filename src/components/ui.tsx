@@ -166,6 +166,12 @@ export function Contact({
           </div>
         </div>
       </div>
+      <p className="text-muted mt-10 text-[11px]">
+        Created by{' '}
+        <a href="https://tessy.co.ke" target="_blank" rel="noopener noreferrer" className={link}>
+          Tessy
+        </a>
+      </p>
     </footer>
   )
 }
